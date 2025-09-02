@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+   #main
+   {
+     height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+   }
+   .shape
+   {
+   margin-top: 10px; 
+    margin-left: 10px;
+    margin-bottom: 10px;
+     height: 200px;
+    width: 200px;
+   
+    border:1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+   #circle
+   {
+   
+    border-radius: 50%;
+   }
+   #diamond
+   {
+    transform: rotate(45deg);
+    margin-top: 50px;
+   }
+  #diamond h1
+   {
+    rotate:-45deg; 
+   }
+   h1
+    {
+      font-size: 40px;
+      font-weight: normal;
+    }
+    #square:hover
+    {
+      background-color: lightblue;
+      cursor: pointer;
+      transform: scale(1.1);
+      transition: all 0.3s ease-in-out;
+    }
+    #diamond:hover
+    {
+      background-color: lightgreen;
+      cursor: pointer;
+      transform: scale(1.1) rotate(45deg);
+      transition: all 0.3s ease-in-out;
+    }
+    #circle:hover
+    {
+      background-color: lightcoral;
+      cursor: pointer;
+      transform: scale(1.1);
+      transition: all 0.3s ease-in-out;
+    }
